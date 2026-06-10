@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-playfair: 'Playfair Display', Georgia, serif;
+  --font-inter: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-poppins: 'Poppins', system-ui, sans-serif;
+
+  --color-primary-green: #138A3D;
+  --color-deep-blue: #0A3D91;
+  --color-accent-blue: #3B82F6;
+  --color-light-bg: #F8FAFC;
+}
+
+/* Base custom styles to tie everything beautifully together */
+body {
+  font-family: var(--font-inter);
+  background-color: #F8FAFC;
+  color: #1E293B;
+  overflow-x: hidden;
+}
+
+/* Custom premium scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F1F5F9;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+/* Glass effect classes */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(229, 231, 235, 0.5);
+}
+
+.glass-badge {
+  background: rgba(19, 138, 61, 0.08);
+  border: 1px solid rgba(19, 138, 61, 0.15);
+  color: #138A3D;
+}
+
+.brand-title {
+  font-family: var(--font-playfair);
+}
+
+.poppins-btn {
+  font-family: var(--font-poppins);
+}

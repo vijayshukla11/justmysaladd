@@ -1,0 +1,27 @@
+{
+  "entities": {
+    "contact_submission": {
+      "title": "Contact Submission",
+      "description": "Form submissions for Just My Salad",
+      "type": "object",
+      "properties": {
+        "submission_id": { "type": "string" },
+        "created_at": { "type": "string", "format": "date-time" },
+        "name": { "type": "string" },
+        "mobile": { "type": "string" },
+        "email": { "type": "string" },
+        "message": { "type": "string" },
+        "image_url": { "type": "string" },
+        "status": { "type": "string" },
+        "source": { "type": "string" }
+      },
+      "required": ["submission_id", "created_at", "name", "mobile", "message"]
+    }
+  },
+  "firestore": {
+    "/contact_submissions/{submissionId}": {
+      "schema": "contact_submission",
+      "description": "Collection of customer inquiries and complaints"
+    }
+  }
+}

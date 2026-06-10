@@ -1,0 +1,6 @@
+{
+  "name": "Just My Salad",
+  "description": "Premium mobile-first landing page, contact hub, and social link portal for Just My Salad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
