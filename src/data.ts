@@ -8,18 +8,8 @@ export const INITIAL_LOCATIONS: LocationDetail[] = [
     category: 'Corporate',
     services: ['Salads', 'Bowls', 'Wraps', 'Corporate Orders', 'Catering'],
     mapsUrl: 'https://maps.google.com/?q=Urmi+Estate+Lower+Parel+West+Mumbai',
-    phone: '+919820012345',
-    whatsapp: 'https://wa.me/919820012345?text=Hi%20Just%20My%20Salad%20Urmi%20Estate'
-  },
-  {
-    id: 'airport-t1',
-    name: 'Chhatrapati Shivaji Maharaj Airport – Terminal 1',
-    address: 'Terminal 1, Chhatrapati Shivaji Maharaj International Airport, Mumbai, Maharashtra',
-    category: 'Airport',
-    services: ['Salads', 'Wraps', 'Grab & Go Meals', 'Airport Travelers'],
-    mapsUrl: 'https://maps.google.com/?q=Terminal+1+Chhatrapati+Shivaji+Maharaj+Airport+Mumbai',
-    phone: '+919930044556',
-    whatsapp: 'https://wa.me/919930044556?text=Hi%20Just%20My%20Salad%20Terminal%201'
+    phone: '+919819936661',
+    whatsapp: 'https://wa.me/919819936661?text=Hi%20Just%20My%20Salad%20Terminal%201'
   },
   {
     id: 'airport-t2-g42',
@@ -28,8 +18,8 @@ export const INITIAL_LOCATIONS: LocationDetail[] = [
     category: 'Airport',
     services: ['Salads', 'Bowls', 'Wraps', 'Healthy Snacks', 'Grab & Go'],
     mapsUrl: 'https://maps.google.com/?q=Terminal+2+Gate+42+Mumbai+International+Airport',
-    phone: '+919930044556',
-    whatsapp: 'https://wa.me/919930044556?text=Hi%20Just%20My%20Salad%20Gate%2042'
+    phone: '+919819936661',
+    whatsapp: 'https://wa.me/919819936661?text=Hi%20Just%20My%20Salad%20Gate%2042'
   },
   {
     id: 'airport-t2-g52',
@@ -38,8 +28,8 @@ export const INITIAL_LOCATIONS: LocationDetail[] = [
     category: 'Airport',
     services: ['Salads', 'Bowls', 'Wraps', 'Healthy Snacks', 'Quick Dine'],
     mapsUrl: 'https://maps.google.com/?q=Terminal+2+Gate+52+Mumbai+International+Airport',
-    phone: '+919930044556',
-    whatsapp: 'https://wa.me/919930044556?text=Hi%20Just%20My%20Salad%20Gate%2052'
+    phone: '+919819936661',
+    whatsapp: 'https://wa.me/919819936661?text=Hi%20Just%20My%20Salad%20Gate%2052'
   }
 ];
 
@@ -67,9 +57,9 @@ export interface CMSConfig {
 
 export const INITIAL_CMS_CONFIG: CMSConfig = {
   logoUrl: '🥗', // Default Premium Emoji or Vector representation
-  orderNowUrl: 'https://docs.google.com/forms/d/e/1FAIpQLSdBdzPVz29OSftr2ImugI30miSp9HSV1VoMQNcHcyrBfdHSwA/viewform?usp=header',
-  whatsappUrl: 'https://wa.me/919820012345?text=Hi%20Just%20My%20Salad!%20I%20would%20like%20to%20order%20some%20fresh%20salads.',
-  phoneUrl: 'tel:+919820012345',
+  orderNowUrl: 'https://justmysalad.com/#',
+  whatsappUrl: 'https://wa.me/919819936661.',
+  phoneUrl: 'tel:+919819936661',
   instagramUrl: 'https://instagram.com/justmysalad',
   youtubeUrl: 'https://youtube.com/c/justmysalad',
   pinterestUrl: 'https://pinterest.com/justmysalad',
